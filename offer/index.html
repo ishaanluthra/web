@@ -1,0 +1,57 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
+<title>Make it yours | Ishaan Web Studio</title><meta name=robots content=noindex>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel=stylesheet>
+<style>
+:root{--ink:#1c1917;--mute:#57534e;--line:#e7e5e4;--soft:#f5f5f4;--a:#0f7a40}
+*{box-sizing:border-box;margin:0;padding:0}body{font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;color:var(--ink);background:#fff}
+::selection{background:var(--a);color:#fff}:focus-visible{outline:3px solid var(--a);outline-offset:3px;border-radius:6px}
+main{max-width:1000px;margin:auto;padding:56px 16px 80px}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.08;letter-spacing:-.03em;text-wrap:balance;max-width:18ch}
+.lead{color:var(--mute);font-size:1.15rem;margin:14px 0 36px;max-width:52ch}
+h2{font-size:1.6rem;letter-spacing:-.02em;margin:56px 0 18px}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px;align-items:start}
+.plan{border:1px solid var(--line);border-radius:20px;padding:26px}.plan.pop{border:2px solid var(--ink)}
+.badge{display:inline-block;font-size:13px;font-weight:700;background:var(--ink);color:#fff;border-radius:99px;padding:3px 12px;margin-bottom:12px}
+.plan h3{font-size:1.2rem}.price{font-size:2.2rem;font-weight:800;letter-spacing:-.02em;margin:6px 0 14px}.price span{font-size:15px;font-weight:500;color:var(--mute)}
+.plan ul{list-style:none;display:grid;gap:8px;margin-bottom:22px}.plan li{padding-left:24px;position:relative}
+.plan li:before{content:"";position:absolute;left:2px;top:.55em;width:12px;height:7px;border-left:2px solid var(--a);border-bottom:2px solid var(--a);transform:rotate(-45deg)}
+.btn{display:block;text-align:center;background:var(--a);color:#fff;font-weight:700;padding:14px;border-radius:14px;text-decoration:none}.btn:hover{background:#0c6635}
+.plan:not(.pop) .btn{background:#fff;color:var(--ink);border:1px solid var(--ink)}
+.adds{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.adds li{background:var(--soft);border-radius:16px;padding:18px 20px;display:grid;grid-template-columns:1fr auto;gap:2px 12px}
+.adds small{grid-column:1/-1;color:var(--mute);font-size:15px}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px;align-items:start}
+.pay{display:flex;gap:20px;align-items:center;flex-wrap:wrap}.pay img{width:180px;height:180px;border:1px solid var(--line);border-radius:16px}
+.pay p{color:var(--mute);max-width:34ch}.upi{font-weight:700;color:var(--ink)}
+.ref{margin-top:56px;background:var(--ink);color:#fff;border-radius:24px;padding:32px}.ref h2{margin:0 0 8px;color:#fff}.ref p{color:#d6d3d1}
+footer{text-align:center;color:var(--mute);font-size:14px;padding:32px 16px}
+.tier[hidden]{display:none}
+</style></head><body><main>
+<h1 id=h>Make your website yours</h1>
+<p class=lead>Pick a plan. Start with just ₹999, and pay the rest only after your site is live on your own name. No risk.</p>
+<div class="tier" data-tier="standard"><div class=plans><article class="plan">
+<h3>Starter</h3><p class=price>₹1,999<span> one-time</span></p><ul><li>Your website, banner removed</li><li>Stays on the current free link</li><li>2 rounds of changes</li></ul>
+<a class=btn data-plan="Starter ₹1,999" href="#">Choose Starter</a></article><article class="plan pop"><p class=badge>Most businesses pick this</p>
+<h3>Pro</h3><p class=price>₹2,999<span> one-time</span></p><ul><li>Your own .in name for 1 year</li><li>Linked from your Google Maps listing</li><li>2 rounds of changes</li></ul>
+<a class=btn data-plan="Pro ₹2,999" href="#">Choose Pro</a></article><article class="plan">
+<h3>Growth</h3><p class=price>₹4,999<span> one-time</span></p><ul><li>Everything in Pro</li><li>Google Business Profile set up</li><li>QR menu or WhatsApp catalogue</li><li>1 month of Care free</li></ul>
+<a class=btn data-plan="Growth ₹4,999" href="#">Choose Growth</a></article></div><h2>Add-ons</h2><ul class=adds><li><b>Care plan</b><span>₹399/month</span><small>Price, menu and offer updates, hosting and domain renewal</small></li><li><b>Google profile setup</b><span>₹999</span><small>Photos, hours, posts and your website button</small></li><li><b>QR menu + table standee design</b><span>₹799</span><small>Customers scan to see your menu</small></li><li><b>Instagram post pack</b><span>₹1,499/month</span><small>8 posts a month in your brand colours</small></li></ul></div><div class="tier" data-tier="premium"><div class=plans><article class="plan">
+<h3>Starter</h3><p class=price>₹3,999<span> one-time</span></p><ul><li>Your website, banner removed</li><li>Stays on the current free link</li><li>3 rounds of changes</li></ul>
+<a class=btn data-plan="Starter ₹3,999" href="#">Choose Starter</a></article><article class="plan pop"><p class=badge>Most businesses pick this</p>
+<h3>Pro</h3><p class=price>₹5,999<span> one-time</span></p><ul><li>Your own .in name for 1 year</li><li>Linked from your Google Maps listing</li><li>Appointment button on every page</li></ul>
+<a class=btn data-plan="Pro ₹5,999" href="#">Choose Pro</a></article><article class="plan">
+<h3>Growth</h3><p class=price>₹9,999<span> one-time</span></p><ul><li>Everything in Pro</li><li>Google Business Profile set up</li><li>Instagram post pack (8 posts)</li><li>3 months of Care free</li></ul>
+<a class=btn data-plan="Growth ₹9,999" href="#">Choose Growth</a></article></div><h2>Add-ons</h2><ul class=adds><li><b>Care plan</b><span>₹699/month</span><small>Updates, hosting, domain renewal, priority changes</small></li><li><b>Google profile setup</b><span>₹999</span><small>Photos, hours, posts and your website button</small></li><li><b>Instagram post pack</b><span>₹1,499/month</span><small>8 posts a month in your brand colours</small></li></ul></div>
+<h2>How payment works</h2>
+<div class=trust>
+<div><p><b>1. Pay ₹999 to start.</b> Scan the QR code with GPay, PhonePe or Paytm.</p><br><p><b>2. We go live within 24 hours</b> with your changes, your photos and your own .in name.</p><br><p><b>3. Pay the rest once you've seen it live.</b> Not happy? Your ₹999 is refunded.</p></div>
+<div class=pay><img src="qr-deposit.png" alt="UPI QR code to pay ₹999"><p>Scan to pay ₹999 to <span class=upi>Ishaan Web Studio</span><br>UPI ID: <span class=upi>9650983455@ptyes</span><br><br>Paying the balance? <a href="qr-any.png">Use this QR code</a> and enter the amount.</p></div>
+</div>
+<section class=ref><h2>Know another business without a website?</h2><p>Send them our way. When they buy, you get ₹500 back or a free month of Care.</p></section>
+</main><footer>Ishaan Web Studio · +91 96509 83455 · WhatsApp us any question</footer>
+<script>
+const q=new URLSearchParams(location.search),b=q.get('b'),tier=q.get('t')==='premium'?'premium':'standard';
+if(b)document.getElementById('h').textContent='Make the '+b+' website yours';
+document.querySelectorAll('.tier').forEach(t=>t.hidden=t.dataset.tier!==tier);
+document.querySelectorAll('.btn[data-plan]').forEach(a=>a.href='https://wa.me/919650983455?text='+encodeURIComponent('Hi Ishaan, I want the '+a.dataset.plan+' plan'+(b?' for '+b:'')+'.'));
+</script></body></html>
